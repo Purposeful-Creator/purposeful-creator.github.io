@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Neal's portfolio: computer science student, skills, projects, and certifications.">
+  <title>Neal | Portfolio</title>
+  <style>
+    :root {
+      --background: #f5f6fa;
+      --surface: #fff;
+      --text: #202431;
+      --muted: #5e6472;
+      --accent: #5046e5;
+      --border: #e3e5ed;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    header {
+      padding: 4rem 1.25rem 3rem;
+      background: #191b2a;
+      color: #fff;
+    }
+    .header-content, main, footer {
+      width: min(100% - 2rem, 960px);
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      line-height: 1.1;
+    }
+    header p {
+      max-width: 700px;
+      color: #d8d9e2;
+      font-size: 1.1rem;
+    }
+    main { padding: 2rem 0 3rem; }
+    section {
+      margin: 1.5rem 0;
+      padding: 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h2 { margin-top: 0; font-size: 1.7rem; }
+    h3 { margin: 0 0 .35rem; }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      padding: 0;
+      list-style: none;
+    }
+    .skills li {
+      padding: .4rem .75rem;
+      border-radius: 999px;
+      background: #eeefff;
+      color: #3730a3;
+      font-size: .95rem;
+    }
+    .project + .project { margin-top: 1.25rem; }
+    .project p, .certifications { color: var(--muted); }
+    .certifications { padding-left: 1.25rem; }
+    .certificate-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1rem;
+    }
+    figure {
+      margin: 0;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: 230px;
+      object-fit: contain;
+      background: #f8f8fa;
+    }
+    figcaption {
+      padding: .75rem 1rem;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    footer {
+      padding-bottom: 2rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Hey there! I'm Neal.</h1>
+      <p>
+        I'm a third-year computer science engineering student at PES University.
+        I'm interested in software development, taking ideas from scratch to
+        production, entrepreneurship, product engineering, and empathizing with
+        customers to improve products. Outside of technology, I enjoy exercising,
+        outdoor sports, learning, and debates.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul class="skills">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+        <li>MERN stack</li><li>Requirements engineering</li><li>Python</li>
+        <li>C</li><li>Data structures</li><li>Data algorithms</li><li>SQL</li>
+        <li>NoSQL databases</li><li>Federated Learning framework Flower</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <article class="project">
+        <h3>Database Management System for a Club</h3>
+        <p>A database management system for a club, created to replace pen-and-paper record keeping with data storage and retrieval methods, including the NoSQL database Redis.</p>
+      </article>
+      <article class="project">
+        <h3>Federated Unlearning Framework</h3>
+        <p>Completed as the deliverable for a research internship at the Centre for Computer Networks and Cyber Security department at PES University. The project helps determine which federated unlearning procedure is the best fit for an objective.</p>
+      </article>
+      <article class="project">
+        <h3>SDN-Based Firewall</h3>
+        <p>A firewall project where a central server controls packet movement through routers and drops packets identified as coming from blacklisted malicious attackers.</p>
+      </article>
+      <article class="project">
+        <h3>Arduino-Based Pet Feeder System</h3>
+        <p>A Microprocessors and Computing Architecture course project that automatically hands treats to a nearby pet depending on the time of day.</p>
+      </article>
+    </section>
+
+    <section id="certifications">
+      <h2>My Certifications</h2>
+      <ul class="certifications">
+        <li>Certificate of completion: Fundamentals of Neo4j</li>
+        <li>Certificate of completion: Research internship</li>
+        <li>Python Basic Certification</li>
+        <li>Certificate of participation: Ideathon</li>
+        <li>Certificate of participation: SLCUMUN 2024</li>
+        <li>Certificate of participation: PESMUN 2025</li>
+        <li>Certificate of participation: AI Film Hackathon</li>
+      </ul>
+
+      <h3>Certificate Images</h3>
+      <div class="certificate-gallery">
+        <figure>
+          <img src="assets/neo4j-fundamentals.png" alt="Neo4j Fundamentals certificate awarded to Neal Punjabi">
+          <figcaption>Neo4j Fundamentals</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/python-basic.png" alt="HackerRank Python Basic certificate awarded to Neal Punjabi">
+          <figcaption>Python (Basic)</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/aarambh-2025.png" alt="Certificate of participation for AARAMBH 2025 at Incub8 2025">
+          <figcaption>AARAMBH 2025 participation certificate</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/ai-film-hackathon.png" alt="Certificate of participation for the AI Film Making Hackathon, Bangalore Edition">
+          <figcaption>AI Film Hackathon</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© Neal</p></footer>
+</body>
+</html>
